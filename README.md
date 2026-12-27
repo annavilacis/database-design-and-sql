@@ -1,7 +1,4 @@
 # Database Design and Advanced SQL
-
-Collaborative coursework from the Databases course in Telecommunications Engineering at Universitat Pompeu Fabra (UPF).
-
 The repository combines conceptual and relational database modeling, MySQL schema implementation, complex SQL queries, data transformation and database automation.
 
 ## Projects
