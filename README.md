@@ -58,7 +58,3 @@ The tourism DDL is provided as a standalone schema script. It does not create or
 The music festival queries and routines require the original course-provided festival schema and its records, which are not included. Some scripts reference the original group schema name and the CSV import script retains its original absolute local path. To reproduce the import, use the included CSV and configure the expected path in a working copy or environment. The requirements also depend on previously defined routines and the appropriate MySQL event/trigger permissions. The historical dataset is not a forecast of future exchange rates.
 
 The advanced SQL exercises require the separate original social-media schema and dataset. The scripts have been preserved as provided and have not been independently executed against the original database environment.
-
-## Academic context
-
-These projects combine collaborative database design and SQL implementations with course-provided schemas and reference data. The original source files and diagrams have been preserved unchanged.
